@@ -1,0 +1,63 @@
+{
+  "subject": "0f471a284f1e09e38020140a70c1d119ffc5a5401b0b8d8f5533da745553444378",
+  "name": {
+    "sequenceNumber": 0,
+    "value": "Bolts Test Dollar",
+    "signatures": [
+      {
+        "publicKey": "1927c82c93bd947eece39a855f58aba62306769b0a61e01a2863a2e7ade95334",
+        "signature": "56a402df1d823411a2089bdf255636398a65644b1daaa2a93167cbf7c71188b296ea3f9f8c4e67986cf9e0130aa119231d4638352277465395d8373e97d67005"
+      }
+    ]
+  },
+  "description": {
+    "sequenceNumber": 0,
+    "value": "USDb is a BoltsDEX Preprod test token for simulated trading. It has no monetary value and cannot be redeemed for US dollars.",
+    "signatures": [
+      {
+        "publicKey": "1927c82c93bd947eece39a855f58aba62306769b0a61e01a2863a2e7ade95334",
+        "signature": "d574988cb6719d04c6a080784275bbd38ad501ea78f53e5f65a581f99594fa8b5fcd67768dada78436d607b0e71e5220e2132be395f24475f11c466c8007a50f"
+      }
+    ]
+  },
+  "ticker": {
+    "sequenceNumber": 0,
+    "value": "USDb",
+    "signatures": [
+      {
+        "publicKey": "1927c82c93bd947eece39a855f58aba62306769b0a61e01a2863a2e7ade95334",
+        "signature": "1bd6c173c6e24c0e1f9f6b55a4e9eb483e93a148c31213de4c20d0130ed403ef1712453d28046ccaefd440c0a2f891a248ed5f25a0567c148810d9935765fd00"
+      }
+    ]
+  },
+  "url": {
+    "sequenceNumber": 0,
+    "value": "https://boltsfinance.org/",
+    "signatures": [
+      {
+        "publicKey": "1927c82c93bd947eece39a855f58aba62306769b0a61e01a2863a2e7ade95334",
+        "signature": "4923b6f36d81c9a060e7611733194879b33aeca854f84b212fd27be779604bfb08f9dd540632ed5137f82a8e74e6e9df1f05c63f18ad61ff31e73839d8a68d06"
+      }
+    ]
+  },
+  "logo": {
+    "sequenceNumber": 0,
+    "value": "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",
+    "signatures": [
+      {
+        "publicKey": "1927c82c93bd947eece39a855f58aba62306769b0a61e01a2863a2e7ade95334",
+        "signature": "1a49864dcd3a6dfed03ac121c9952e9e23e59cb5590422ecd4d88dbebf78e5ccdb2923e374ecad05be147feba62ef69692e0f304f8b98cbdb104cd76ad333602"
+      }
+    ]
+  },
+  "decimals": {
+    "sequenceNumber": 0,
+    "value": 6,
+    "signatures": [
+      {
+        "publicKey": "1927c82c93bd947eece39a855f58aba62306769b0a61e01a2863a2e7ade95334",
+        "signature": "51ac05be486b785e841bd7750293c45c02952feec5d1fd8d701ae0010226b2545e9f3f284b05eb2aff15b484e8d7fe5923223c461780b0cb32e03b693bf58206"
+      }
+    ]
+  }
+}
